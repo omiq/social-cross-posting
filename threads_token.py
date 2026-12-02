@@ -31,7 +31,7 @@ HERE = Path(__file__).resolve().parent
 BASE = HERE / ".env"
 # SOCIAL_ENV=.env.makerhacks points the token helpers at a second brand's file.
 ENV = HERE / os.environ.get("SOCIAL_ENV", ".env")
-SCOPES = "threads_basic,threads_content_publish"
+SCOPES = "threads_basic,threads_content_publish,threads_manage_replies"  # replies: post_thread.py (2026-12-02)
 DEFAULT_REDIRECT = "https://localhost/threads-callback"
 
 
